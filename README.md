@@ -11,6 +11,9 @@ I am a Senior QA Engineer with 11+ years of experience across HR/Payroll, E-Lear
 3. **QA Process Implementation**: An anonymized case study showing how I approach establishing a QA function where no formal QA process exists.
 4. **Exploratory Testing and Defect Analysis**: Exploratory charters, risk-based coverage, defect reports and investigation notes.
 5. **Test Strategy and Release Quality**: Requirement analysis, test planning, risk assessment, traceability, release readiness and QA metrics.
+6. **CI/CD and Automated Reporting**: GitHub Actions pipelines for the API and cross-browser suites.
+7. **SQL Data Validation**: QA-focused SQL against a fictional HR/payroll dataset.
+8. **TaskFlow QA Case Study**: Risk assessment, test plan, automated checks and [real defects](taskflow-qa/defect-log.md) for a working Kanban app.
 
 ## Websites
 Personal projects and concept demos, linked from the Websites section of the portfolio.
