@@ -12,6 +12,18 @@ I am a Senior QA Engineer with 11+ years of experience across HR/Payroll, E-Lear
 4. **Exploratory Testing and Defect Analysis**: Exploratory charters, risk-based coverage, defect reports and investigation notes.
 5. **Test Strategy and Release Quality**: Requirement analysis, test planning, risk assessment, traceability, release readiness and QA metrics.
 
+## Websites
+Personal projects and concept demos, linked from the Websites section of the portfolio.
+
+- [TaskFlow](https://nokulungah.github.io/taskflow/): Kanban project board with an automated test suite
+- [Life After Matric SA](https://nokulungah.github.io/Life-After-Matric-SA/): life-skills guides and calculators
+- [Beach Day](https://nokulungah.github.io/beach-day/): Durban and KZN beach and surf planner
+- [CrimeWatch](https://nokulungah.github.io/crimewatch-demo/): SAPS crime statistics explorer
+- [What's in My Fridge](https://nokulungah.github.io/whats-in-my-fridge-demo/): ingredient-based recipe finder
+- [Clothing Store](https://nokulungah.github.io/clothes-store-demo/): e-commerce concept demo
+- [Digital Fortune Teller](https://nokulungah.github.io/digital-fortune-teller-demo/): card reading concept demo
+- [Aweh](https://nokulungah.github.io/aweh/): community chat prototype
+
 ## Core Skills
 Playwright · TypeScript · Cucumber/Gherkin · Postman · Swagger · SoapUI · Functional Testing · Regression · Integration · UAT · Release Testing · SQL · Jira · Confluence · Azure DevOps · TestRail · TestMo · Zephyr · GitHub · GitLab · Docker · QA Process Design · Test Strategy · Defect Management · Leadership · Mentorship
 
