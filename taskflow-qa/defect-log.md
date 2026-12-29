@@ -1,5 +1,7 @@
 # TaskFlow: Defect Log
 
+> Created with AI assistance. Claude, an AI assistant, ran the exploratory session, wrote the fixes and new tests, and drafted this document. Nokulunga Hlongwa set the requirements, retested the fixes for TF-02, TF-04 and TF-06 on the live site, and reviewed the severity ratings.
+
 These are real defects in [TaskFlow](https://github.com/NokulungaH/taskflow), not fictional examples.
 
 **Status:** all six defects were fixed on 29 December 2026 in commit [`c4a5263`](https://github.com/NokulungaH/taskflow/commit/c4a5263), with an automated test for each.

@@ -1,5 +1,7 @@
 # TaskFlow: Risk Assessment and Test Plan
 
+> Created with AI assistance. Claude, an AI assistant, ran the exploratory session, wrote the fixes and new tests, and drafted this document. Nokulunga Hlongwa set the requirements, retested the fixes for TF-02, TF-04 and TF-06 on the live site, and reviewed the severity ratings.
+
 **Product:** [TaskFlow](https://nokulungah.github.io/taskflow/), a Kanban board that runs entirely in the browser. [Source](https://github.com/NokulungaH/taskflow)  
 **Builds assessed:** commit `82c64d3`, then `c4a5263` after fixes  
 **Session date:** 29 December 2026

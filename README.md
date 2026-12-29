@@ -6,6 +6,8 @@ A practical QA engineering portfolio demonstrating senior-level quality engineer
 I am a Senior QA Engineer with 11+ years of experience across HR/Payroll, E-Learning and iGaming. My experience spans manual and functional testing, API testing, regression and integration testing, UAT, release testing, SQL and data validation, test automation strategy, defect management and QA leadership.
 
 ## Portfolio Projects
+The projects and websites in this portfolio were built with AI assistance.
+
 1. **Web Automation Framework**: Playwright + TypeScript end-to-end automation against SauceDemo.
 2. **API Automation Framework**: Playwright + TypeScript tests against public JSONPlaceholder covering CRUD-style responses, negative validation, contracts, filtering and data integrity.
 3. **QA Process Implementation**: An anonymized case study showing how I approach establishing a QA function where no formal QA process exists.
