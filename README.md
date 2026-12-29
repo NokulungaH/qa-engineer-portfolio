@@ -23,6 +23,7 @@ Personal projects and concept demos, linked from the Websites section of the por
 - [Clothing Store](https://nokulungah.github.io/clothes-store-demo/): e-commerce concept demo
 - [Digital Fortune Teller](https://nokulungah.github.io/digital-fortune-teller-demo/): card reading concept demo
 - [Aweh](https://nokulungah.github.io/aweh/): community chat prototype
+- [Home Plan Designer](https://nokulungah.github.io/home-plan-designer-demo/): floor plan and 3D house view generator
 
 ## Core Skills
 Playwright · TypeScript · Cucumber/Gherkin · Postman · Swagger · SoapUI · Functional Testing · Regression · Integration · UAT · Release Testing · SQL · Jira · Confluence · Azure DevOps · TestRail · TestMo · Zephyr · GitHub · GitLab · Docker · QA Process Design · Test Strategy · Defect Management · Leadership · Mentorship
