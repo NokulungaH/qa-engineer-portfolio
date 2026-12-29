@@ -26,3 +26,4 @@ button.button{font:inherit;cursor:pointer}.contact-dialog{width:min(500px,calc(1
 @media(min-width:851px){.project.wide{grid-column:span 3}}
 .more-sites{margin:28px 0 0;color:var(--muted)}.more-sites a{color:var(--ink);font-weight:700;text-underline-offset:4px}
 .ai-note{margin:34px 0 0;padding-top:18px;border-top:1px solid var(--line);max-width:850px;color:var(--muted);font-size:14px}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.open-badge{background:var(--accent);color:var(--ink);padding:8px 12px;font-size:13px;letter-spacing:.06em}
