@@ -8,15 +8,15 @@ I am a Senior QA Engineer with 11+ years of experience across HR/Payroll, E-Lear
 ## Portfolio Projects
 The projects and websites in this portfolio were built with AI assistance.
 
-1. **Web Automation Framework**: Playwright + TypeScript end-to-end automation against SauceDemo.
-2. **API Automation Framework**: Playwright + TypeScript tests against public JSONPlaceholder covering CRUD-style responses, negative validation, contracts, filtering and data integrity.
-3. **QA Process Implementation**: An anonymized case study showing how I approach establishing a QA function where no formal QA process exists.
-4. **Exploratory Testing and Defect Analysis**: Exploratory charters, risk-based coverage, defect reports and investigation notes.
-5. **Test Strategy and Release Quality**: Requirement analysis, test planning, risk assessment, traceability, release readiness and QA metrics.
-6. **CI/CD and Automated Reporting**: GitHub Actions pipelines for the API and cross-browser suites.
-7. **SQL Data Validation**: QA-focused SQL against a fictional HR/payroll dataset.
-8. **TaskFlow QA Case Study**: Risk assessment, test plan, automated checks and [real defects](taskflow-qa/defect-log.md) for a working Kanban app.
-9. **Salary Calculator QA**: Boundary tests on South African tax, UIF and retirement rules, with [real defects](salary-calculator-qa/defect-log.md) found and fixed, each now covered by an automated test.
+1. **TaskFlow QA Case Study**: Risk assessment, test plan, automated checks and [real defects](taskflow-qa/defect-log.md) for a working Kanban app.
+2. **Salary Calculator QA**: Boundary tests on South African tax, UIF and retirement rules, with [real defects](salary-calculator-qa/defect-log.md) found and fixed, each now covered by an automated test.
+3. **Web Automation Framework**: Playwright + TypeScript end-to-end automation against SauceDemo.
+4. **API Automation Framework**: Playwright + TypeScript tests against public JSONPlaceholder covering CRUD-style responses, negative validation, contracts, filtering and data integrity. Includes a [Postman collection](api-automation/postman/) run with Newman.
+5. **QA Process Implementation**: An anonymized case study showing how I approach establishing a QA function where no formal QA process exists.
+6. **Exploratory Testing and Defect Analysis**: [Six real defect reports](senior-qa-evidence/defect-reports.md) from two working apps, plus practice exploratory charters.
+7. **Test Strategy and Release Quality**: Requirement analysis, test planning, risk assessment, traceability, release readiness and QA metrics.
+8. **CI/CD and Automated Reporting**: GitHub Actions pipelines for the API and cross-browser suites.
+9. **SQL Data Validation**: QA-focused SQL against a fictional HR/payroll dataset.
 
 ## Websites
 Personal projects and concept demos, linked from the Websites section of the portfolio.

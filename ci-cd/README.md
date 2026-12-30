@@ -14,7 +14,7 @@ The web suite runs as a browser matrix across **Chromium, Firefox and WebKit**. 
 Using `fail-fast: false` means one browser failure does not hide the results from the others.
 
 ## API pipeline
-The API suite runs independently because it does not require browser installation. It executes the complete service-level suite and uploads the Playwright HTML report.
+The API suite runs independently because it does not require browser installation. It executes the complete service-level suite and uploads the Playwright HTML report. A second job runs the Postman collection with Newman and uploads the results.
 
 ## Trigger strategy
 Both pipelines run when relevant project/workflow files change, on relevant pull requests, and can also be started manually. Path filters avoid spending CI time on unrelated portfolio content changes.

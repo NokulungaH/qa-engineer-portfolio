@@ -34,3 +34,13 @@ npm run test:regression
 ```
 
 The suite is intended as portfolio demonstration work and contains no employer or production data.
+
+## Postman collection
+
+`postman/jsonplaceholder.postman_collection.json` has 12 requests covering reads, writes and missing records. Import it into Postman and choose **Run collection**, or run it with Newman:
+
+```bash
+npx newman@6.2.1 run postman/jsonplaceholder.postman_collection.json
+```
+
+It runs in GitHub Actions with the Playwright suite.
