@@ -10,7 +10,7 @@ The projects and websites in this portfolio were built with AI assistance.
 
 1. **TaskFlow QA Case Study**: Risk assessment, test plan, automated checks and [real defects](taskflow-qa/defect-log.md) for a working Kanban app.
 2. **Salary Calculator QA**: Boundary tests on South African tax, UIF and retirement rules, with [real defects](salary-calculator-qa/defect-log.md) found and fixed, each now covered by an automated test.
-3. **Betting Wallet API**: Repeated bets, race conditions, access and self-exclusion on a [practice iGaming wallet](https://github.com/NokulungaH/betting-wallet-api), with 12 planted bugs to prove the tests work.
+3. **Betting Wallet API**: Repeated bets, race conditions, access and self-exclusion on a [practice iGaming wallet](https://github.com/NokulungaH/betting-wallet-api), with 12 planted bugs to prove the tests work and k6 load tests.
 4. **Web Automation Framework**: Playwright + TypeScript end-to-end automation against SauceDemo.
 5. **API Automation Framework**: Playwright + TypeScript tests against public JSONPlaceholder covering CRUD-style responses, negative validation, contracts, filtering and data integrity. Includes a [Postman collection](api-automation/postman/) run with Newman.
 6. **QA Process Implementation**: An anonymized case study showing how I approach establishing a QA function where no formal QA process exists.

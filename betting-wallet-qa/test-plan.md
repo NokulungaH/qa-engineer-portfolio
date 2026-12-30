@@ -20,6 +20,7 @@ Likelihood (L) and impact (I) are scored 1 to 5.
 | R5 | A player who excluded themselves can still gamble | 2 | 5 | 10 | Bets and deposits refused; open bets still paid; withdrawals still allowed |
 | R6 | A balance cannot be explained | 2 | 5 | 10 | Transactions checked against the balance after every test |
 | R7 | A wrong amount is accepted | 3 | 4 | 12 | Limits, one cent either side, and values that are not whole cents |
+| R8 | The wallet is too slow when it is busy | 3 | 4 | 12 | k6 tests at normal load, in a sudden rush and up to 800 visits a second |
 
 ## Decisions the tests rely on
 
@@ -42,6 +43,7 @@ A real team would agree on these with the product owner. Here they were chosen f
 | Random actions | One of the 41 tests: 150 random actions compared with a separate calculation | 1 test |
 | Planted bugs | A script that breaks a copy of the wallet, one bug at a time | 12 bugs |
 | Postman | Collection run with Newman | 17 requests, 71 checks |
+| Speed | k6 | 3 tests, plus a planted slowdown |
 
 After every API test, each player's transactions must add up to their balance and must never drop below zero. Retries are switched off, and everything runs on GitHub on every push.
 
@@ -81,6 +83,56 @@ These are deliberate faults, not defects found in the wallet. Each must make at 
 | An excluded player can still bet | Caught |
 | A refund is missing from the transaction list | Caught |
 
+## Speed
+
+Tested with k6. A visit is one bet, its result and a balance check. One visit in 20 sends its bet twice at the same moment.
+
+**Goal, set before the first run:** 100 visits a second, with 95% of each type of request within 100 ms and 99% within 250 ms, no visits turned away, and fewer than 1 in 1 000 requests failing. A real team would set this from expected traffic.
+
+| Test | What it does |
+|---|---|
+| Normal | 100 visits a second for 40 seconds |
+| Spike | Jumps from 20 to 300 visits a second, then back |
+| Limit | Climbs from 50 to 800 visits a second |
+
+### First run: missed the goal, with results that disagreed
+
+[One run](https://github.com/NokulungaH/betting-wallet-api/actions/runs/52782667843) missed the limits at 100 visits a second, while another machine met them at 300. A single run on each machine could not explain that.
+
+### Finding the cause
+
+Four versions were then run in turns on [eight machines](https://github.com/NokulungaH/betting-wallet-api/actions/runs/52783101579), twice on each, at 100 visits a second. The figures are the time within which 95% of bets were answered.
+
+| Version | Five machines | Three slow machines |
+|---|---:|---:|
+| Wallet as it is | 1 to 3 ms | 149 to 375 ms |
+| Database in memory | about 1 ms | 1 to 2 ms |
+| Setting A: still waits for the disk | 1 to 2 ms | 12 to 662 ms |
+| Setting B: does not wait for the disk | 1 to 2 ms | 1 to 58 ms |
+
+With the database in memory, the same wallet was fast on every machine. The delay was the disk, not the wallet's code: every accepted bet waits until it is safely saved.
+
+### Decision
+
+- **Setting A was not used.** It helped on two of the slow machines and was worse on the third.
+- **Setting B was not used.** A power cut could lose bets that were already accepted, which matters more than speed.
+- **The tests were split.** With the database in memory they check the wallet's own code, and a missed limit fails the run. With the database on disk, missed limits are only reported, because the machines differ too much.
+
+### Results
+
+[Test run](https://github.com/NokulungaH/betting-wallet-api/actions/runs/52783786852)
+
+| Test | Goal | Result |
+|---|---|---|
+| Normal, in memory | 95% within 100 ms | Met: every type of request within 1 ms |
+| Spike, in memory | 95% within 500 ms | Met: every type of request within 2 ms |
+| Limit, in memory | Find the highest step within the goal | 800 visits a second, the highest step tried, so the real limit was not reached |
+| Normal, on disk, three machines | 95% within 100 ms, 99% within 250 ms | **Met on two, missed on one** (99% of bets within 298 ms, and 8 visits turned away) |
+| Balances after every speed test | All correct | Met: no wrong balances and no double bets, even in the slow runs |
+| A wallet slowed by 20 ms a bet on purpose | Must miss the limits | Met: it was noticed |
+
+**Before going live:** test on the real server's disk. These figures do not show how the wallet would do there.
+
 ## Exit criteria
 
 | Criterion | Result |
@@ -89,10 +141,13 @@ These are deliberate faults, not defects found in the wallet. Each must make at 
 | Every planted bug is caught | Met, 12 of 12 |
 | At least one race test catches a missing lock in every run | Met after the five new tests were added |
 | Every risk scoring 10 or more is tested | Met |
+| The wallet's own code meets the speed goal | Met |
+| The speed goal is met with the database on disk | **Depends on the machine.** Must be tested on the real server |
 
 ## Not covered
 
-- Speed under heavy load. This is a separate piece of work.
+- Speed on a real server, over a real network, or for hours at a time
+- Players with very long histories. The transaction list is sent all at once, so it will get slower as it grows
 - A server that stops halfway through a request
 - Bonuses, other currencies, deposit limits set by the player, and real payment providers
 - Player verification and licensing rules
