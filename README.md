@@ -16,6 +16,7 @@ The projects and websites in this portfolio were built with AI assistance.
 6. **CI/CD and Automated Reporting**: GitHub Actions pipelines for the API and cross-browser suites.
 7. **SQL Data Validation**: QA-focused SQL against a fictional HR/payroll dataset.
 8. **TaskFlow QA Case Study**: Risk assessment, test plan, automated checks and [real defects](taskflow-qa/defect-log.md) for a working Kanban app.
+9. **Salary Calculator QA**: Boundary tests on South African tax, UIF and retirement rules, with [real defects](salary-calculator-qa/defect-log.md) found and fixed, each now covered by an automated test.
 
 ## Websites
 Personal projects and concept demos, linked from the Websites section of the portfolio.
@@ -30,6 +31,8 @@ Personal projects and concept demos, linked from the Websites section of the por
 - [Home Plan Designer](https://nokulungah.github.io/home-plan-designer-demo/): floor plan and 3D house view generator
 - [Mamba](https://nokulungah.github.io/snake-game/): snake game with unit, browser and accessibility tests
 - [ShelfLife.fm](https://nokulungah.github.io/shelflife-fm/): ambient rooms with generated sound and automated audio tests
+- [Unstuck](https://nokulungah.github.io/matric-unstuck/): matric Maths, CAT and Physical Sciences in plain English
+- [Umzimba](https://nokulungah.github.io/umzimba/): exercise finder with a tappable body map
 
 ## Core Skills
 Playwright · TypeScript · Cucumber/Gherkin · Postman · Swagger · SoapUI · Functional Testing · Regression · Integration · UAT · Release Testing · SQL · Jira · Confluence · Azure DevOps · TestRail · TestMo · Zephyr · GitHub · GitLab · Docker · QA Process Design · Test Strategy · Defect Management · Leadership · Mentorship
