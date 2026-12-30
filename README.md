@@ -27,7 +27,6 @@ Personal projects and concept demos, linked from the Websites section of the por
 - [What's in My Fridge](https://nokulungah.github.io/whats-in-my-fridge-demo/): ingredient-based recipe finder
 - [Clothing Store](https://nokulungah.github.io/clothes-store-demo/): e-commerce concept demo
 - [Digital Fortune Teller](https://nokulungah.github.io/digital-fortune-teller-demo/): card reading concept demo
-- [Aweh](https://nokulungah.github.io/aweh/): community chat prototype
 - [Home Plan Designer](https://nokulungah.github.io/home-plan-designer-demo/): floor plan and 3D house view generator
 - [Mamba](https://nokulungah.github.io/snake-game/): snake game with unit, browser and accessibility tests
 - [ShelfLife.fm](https://nokulungah.github.io/shelflife-fm/): ambient rooms with generated sound and automated audio tests
